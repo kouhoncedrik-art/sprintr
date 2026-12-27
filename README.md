@@ -1,26 +1,79 @@
-# Sprintr
 
-Application web mobile-first en français : analyse une photo d'un terrain ou d'un équipement sportif et propose trois exercices adaptés.
 
-## Démarrage local
+# 🚀 Sprintr
 
-1. Installe Node.js 20 ou plus récent.
-2. Ouvre un terminal dans le dossier du projet.
-3. Exécute `npm install`.
-4. Copie `.env.example` vers `.env.local`.
-5. Ajoute ta clé API OpenAI dans `OPENAI_API_KEY`.
-6. Exécute `npm run dev`, puis ouvre http://localhost:3000.
+**Sprintr — Ton coach sportif intelligent dans ta poche.**
 
-## Déploiement Vercel
+Sprintr est une application web mobile-first qui utilise l'intelligence artificielle pour analyser les terrains et équipements sportifs à partir d'une photo et générer trois exercices adaptés à l'environnement de l'utilisateur.
 
-1. Envoie le contenu de ce dossier dans ton dépôt GitHub.
-2. Sur Vercel, importe le dépôt `sprintr`.
-3. Dans les variables d'environnement Vercel, ajoute `OPENAI_API_KEY` avec ta clé.
-4. Déploie le projet.
+## ✨ Fonctionnalités
 
-## Important — version de démarrage SaaS
+- 📸 Analyse intelligente des photos.
+- 🤖 Génération de trois exercices personnalisés.
+- 💪 Exercices adaptés au matériel visible.
+- 📚 Historique des programmes sportifs.
+- 👤 Profil utilisateur.
+- 📱 Interface adaptée aux mobiles et ordinateurs.
 
-- L'analyse photo et la génération d'exercices utilisent l'API OpenAI. Une clé API valide est nécessaire.
-- L'historique et le prénom sont conservés dans le navigateur de l'utilisateur (localStorage) dans cette première version.
-- Il n'y a pas encore de comptes utilisateurs sécurisés ni de base de données multi-utilisateur. Pour un SaaS public, ajoute ensuite une authentification et une base de données (par exemple Supabase), ainsi que des limites d'utilisation et une politique de confidentialité.
-- Ne mets jamais la clé API dans le code du navigateur : elle doit rester dans les variables d'environnement du serveur.
+## 🛠 Technologies
+
+- Next.js 15
+- React 19
+- TypeScript
+- OpenAI API
+- CSS personnalisé
+
+## ⚙️ Installation
+
+1. Installer Node.js 20 ou supérieur.
+2. Télécharger ou cloner le dépôt GitHub.
+3. Ouvrir un terminal dans le dossier du projet.
+4. Installer les dépendances :
+
+```bash
+npm install
+```
+
+5. Créer un fichier `.env.local` à la racine du projet.
+6. Ajouter la clé API :
+
+```env
+OPENAI_API_KEY=ta_cle_api
+```
+
+7. Démarrer l'application :
+
+```bash
+npm run dev
+```
+
+8. Ouvrir http://localhost:3000.
+
+## 🌍 Déploiement
+
+Sprintr peut être déployé sur Vercel.
+
+1. Connecter le dépôt GitHub à Vercel.
+2. Importer le projet Sprintr.
+3. Configurer la variable d'environnement `OPENAI_API_KEY`.
+4. Lancer le déploiement.
+
+## 🔐 Sécurité
+
+- La clé API OpenAI doit rester exclusivement côté serveur.
+- Ne jamais publier le fichier `.env.local`.
+- Protéger les routes API contre les utilisations abusives.
+- Ajouter une authentification avant de proposer des comptes personnels.
+
+## 📌 Évolutions prévues
+
+- Inscription et connexion sécurisées.
+- Base de données utilisateurs.
+- Synchronisation des historiques.
+- Abonnement gratuit et Premium.
+- Tableau de bord personnel.
+- Limitation des utilisations selon les abonnements.
+
+## 📄 Licence
+
+Projet privé — Sprintr.
